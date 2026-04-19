@@ -6,6 +6,9 @@ Designed for indie developers to create visual novels with minimal coding—just
 ![Godot](https://img.shields.io/badge/Godot-4.0+-blue?logo=godotengine)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
+<img width="870" height="708" alt="1589385846" src="https://github.com/user-attachments/assets/363667a7-b061-4fac-8a05-6b572102562a" />
+
+
 # ✨ Features
 
 ### 🧠 Core Engine
